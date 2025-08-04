@@ -1,0 +1,78 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #ffe8f0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    color: #5c3342;
+    transition: background-color 0.5s ease;
+}
+
+.container {
+    background: #ffffff;
+    border: 3px solid #ffb3c6;
+    border-radius: 20px;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+#teddy {
+    width: 150px;
+    margin-bottom: 20px;
+    transition: transform 0.5s ease;
+}
+
+#message {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.buttons button {
+    font-size: 1.2rem;
+    padding: 10px 25px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#yes-btn {
+    background-color: #ff8fab;
+}
+
+#yes-btn:hover {
+    background-color: #ff74a2;
+}
+
+#no-btn {
+    background-color: #c9a5b3;
+}
+
+#no-btn:hover {
+    background-color: #b18e9c;
+}
+
+/* Animation for a happy teddy */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-30px);}
+    60% {transform: translateY(-15px);}
+}
+
+.happy-teddy {
+    animation: bounce 1s ease-in-out;
+}
